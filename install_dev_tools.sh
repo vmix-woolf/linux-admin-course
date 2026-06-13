@@ -176,8 +176,8 @@ install_django() {
     if [ "$OS" = "macos" ]; then
         python3 -m pip install --user --break-system-packages Django
     else
-        python3 -m pip install --user Django || \
-        python3 -m pip install --user --break-system-packages Django
+        python3 -m pip install --user --break-system-packages Django || \
+        python3 -m pip install --user Django
     fi
 }
 
